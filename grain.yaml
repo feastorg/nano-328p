@@ -8,7 +8,7 @@ category: "module"
 summary: "Nano-format ATmega328P development board with FT231X USB-UART, pin-compatible with the Arduino Nano V3."
 
 version:
-  hardware: null
+  hardware: "r1"
 
 license:
   hardware: "CERN-OHL-S-2.0"
@@ -30,4 +30,4 @@ firmware: null
 
 metadata:
   tags: ["nano", "atmega328p", "dev-board"]
-  updated: "2026-12-13"
+  updated: "2026-12-14"
