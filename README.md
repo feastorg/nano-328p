@@ -10,6 +10,16 @@ ATmega328P-MUR, FT231XS USB-UART on Micro-B, 43.2 × 18 mm, two layers, parts on
 - Revision: r1, not yet ordered.
 - Known issues: [open issues](https://github.com/feastorg/nano-328p/issues).
 
+## USB-UART
+
+- **U2, FT231XS**, is single-source (FTDI). It stays because the board is built around it: no
+  crystal, a 3.3 V regulator (3V3OUT) for its own I/O, and TX/RX LED outputs on CBUS1/CBUS2 as
+  shipped, so a new chip needs no FT_PROG step.
+- Its I/O runs at 3.3 V (VCCIO on 3V3OUT; VCCIO's absolute maximum is 4.0 V). U5 (74AHCT1G125)
+  lifts TXD to 5 V for the ATmega's RXD, and U4 (74AHCT1G126) lifts DTR# to 5 V for the
+  auto-reset through C9. The ATmega's 5 V TXD goes straight to RXD, which is rated to 5.8 V.
+- The upper LED, D4 (green), shows RX; the lower one, D3 (red), shows TX.
+
 ## Before ordering
 
 The pre-fab checklist and how to order from JLC are in bread-infra's
