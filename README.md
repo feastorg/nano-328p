@@ -1,18 +1,32 @@
-# nano-dev-boards
+# nano-328p
 
-Nano-format MCU development boards designed in KiCad.
+A Nano-format ATmega328P development board, pin-compatible with the Arduino Nano V3:
+ATmega328P-MUR, FT231XS USB-UART on Micro-B, 43.2 × 18 mm, two layers, parts on both sides.
+
+**Board:** KiCad project in [`hardware/`](hardware/) · details in [`grain.yaml`](grain.yaml)
 
 ## Status
 
-The development status of various versions of the Arduino Nano V3.3 KiCAD project is indicated below:
+- Revision: r1, not yet ordered.
+- Known issues: [open issues](https://github.com/feastorg/nano-328p/issues).
 
-![Status: Planning](https://img.shields.io/badge/Status-Planning-3B82F6?logoColor=white&color=3B82F6)
-![Status: Development](https://img.shields.io/badge/Status-Development-FBBF24?logoColor=white&color=FBBF24)
-![Status: Testing](https://img.shields.io/badge/Status-Testing-F97316?logoColor=white&color=F97316)
-![Status: Production](https://img.shields.io/badge/Status-Production-10B981?logoColor=white&color=10B981)
+## Before ordering
 
-| Project       | Status                                                                                                      | Description                                                 |
-| ------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| Nano Every    | ![Status: Development](https://img.shields.io/badge/Status-Development-FBBF24?logoColor=white&color=FBBF24) | Nano format featuring ATmega4809 microcontroller.           |
-| Nano Original | ![Status: Testing](https://img.shields.io/badge/Status-Testing-F97316?logoColor=white&color=F97316)         | A recreation of the beloved Arduino Nano V3.3.              |
-| Nano Shield   | ![Status: Testing](https://img.shields.io/badge/Status-Testing-F97316?logoColor=white&color=F97316)         | A breakout shield board for Nano-format development boards. |
+The pre-fab checklist and how to order from JLC are in bread-infra's
+[jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
+
+- [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
+
+## Development
+
+`just check` runs ERC and DRC (with schematic parity) on the board and fails on any error.
+
+## References
+
+- [Designing Arduino Nano Hardware](https://docs.arduino.cc/learn/hardware/nano-pcb-guide/)
+- Arduino Nano datasheet and schematic (A000005): [`docs/datasheets/`](docs/datasheets/)
+- USB connector: [Amphenol 10118193-0001LF](https://www.digikey.ca/en/products/detail/amphenol-cs-fci/10118193-0001LF/2785388)
+
+## License
+
+Hardware under CERN-OHL-S-2.0, software under GPL-3.0-or-later: see [LICENSING.md](LICENSING.md).
