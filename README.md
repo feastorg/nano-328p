@@ -35,6 +35,23 @@ Check these on the first boards:
 - The RX and TX LEDs in the dark with the UART idle: their anodes are on +5V and the off-state
   leakage of the CBUS pins (up to 10 uA) could make them glow.
 
+## Bill of materials
+
+The schematic is the BOM. Each fitted part carries `Manufacturer`, `MPN` and `LCSC`: a JLC/LCSC
+part number when JLC places it, or `hand` when it is soldered by hand (the three pin headers).
+`just bom` writes `build/bom.csv`, one row per value, footprint and MPN; without `just`:
+
+```sh
+kicad-cli sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,LCSC,QUANTITY" \
+  --labels "Refs,Value,Footprint,Manufacturer,MPN,LCSC,Qty" --group-by "Value,Footprint,MPN" \
+  --ref-range-delimiter "" -o build/bom.csv hardware/nano_original.kicad_sch
+```
+
+- JLC parts sit on both sides, so the order is a two-sided Standard assembly.
+- J1 (Micro-B, Amphenol 10118193-0001LF) is SMT with two through-hole shield legs ("2 DIP
+  legs" in Amphenol's table). JLC places it; the legs need through-hole soldering, by JLC's
+  through-hole service or by hand.
+
 ## Before ordering
 
 The pre-fab checklist and how to order from JLC are in bread-infra's
