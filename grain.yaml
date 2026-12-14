@@ -1,0 +1,33 @@
+grain_schema_version: "1.0"
+
+id: "nano-328p"
+name: "Nano 328P"
+status: "prototype"
+category: "module"
+
+summary: "Nano-format ATmega328P development board with FT231X USB-UART, pin-compatible with the Arduino Nano V3."
+
+version:
+  hardware: null
+
+license:
+  hardware: "CERN-OHL-S-2.0"
+  firmware: null
+  documentation: null
+
+repository:
+  url: "https://github.com/feastorg/nano-328p"
+
+compatibility: ["Arduino Nano"]
+
+related_slices: null
+
+hardware:
+  form_factor: "arduino-nano"
+  pcb_layers: 2
+
+firmware: null
+
+metadata:
+  tags: ["nano", "atmega328p", "dev-board"]
+  updated: "2026-12-13"
