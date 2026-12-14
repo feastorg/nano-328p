@@ -5640,6 +5640,233 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Logic_LevelTranslator:SN74LV1T34DCK"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SN74LV1T34DCK"
+				(at 5.08 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+				(at 20.32 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf"
+				(at -10.16 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-353"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "single buffer level shift"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?353*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SN74LV1T34DCK_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SN74LV1T34DCK_1_1"
+				(polyline
+					(pts
+						(xy -0.762 -0.762) (xy -0.762 0.762) (xy 1.016 0) (xy -0.762 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin no_connect line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 287.02 12.7)
@@ -6014,6 +6241,14 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f86caf81-f522-4e5a-a5b7-550a30d7f3ff")
+	)
+	(no_connect
+		(at 325.12 99.06)
+		(uuid "e67106c4-0a6f-4696-b56f-3e7931b10e84")
+	)
+	(no_connect
+		(at 325.12 139.7)
+		(uuid "1824c623-cca6-4eb9-97fa-bf94a392e617")
 	)
 	(no_connect
 		(at 113.03 113.03)
@@ -15466,7 +15701,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 370.84 142.24 0)
+		(at 62.23 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15476,7 +15711,7 @@
 		(dnp no)
 		(uuid "b582b5d5-3ae6-4ab9-a6cc-3670349be623")
 		(property "Reference" "C12"
-			(at 371.475 139.7 0)
+			(at 62.865 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15487,7 +15722,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 371.475 144.78 0)
+			(at 62.865 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15498,7 +15733,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 371.805 146.05 0)
+			(at 63.195 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15509,7 +15744,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 370.84 142.24 0)
+			(at 62.23 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15520,7 +15755,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 370.84 142.24 0)
+			(at 62.23 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15547,7 +15782,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 138.43) (xy 370.84 135.89)
+			(xy 62.23 118.11) (xy 62.23 115.57)
 		)
 		(stroke
 			(width 0)
@@ -15557,7 +15792,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 370.84 135.89 0)
+		(at 62.23 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15568,7 +15803,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e0ad8f4-c3a3-45ab-a5c1-4e74db87cdb1")
 		(property "Reference" "#PWR040"
-			(at 370.84 139.7 0)
+			(at 62.23 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15579,7 +15814,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 370.84 130.81 0)
+			(at 62.23 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15589,7 +15824,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 370.84 135.89 0)
+			(at 62.23 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15600,7 +15835,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 370.84 135.89 0)
+			(at 62.23 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15611,7 +15846,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 370.84 135.89 0)
+			(at 62.23 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15635,7 +15870,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 146.05) (xy 370.84 148.59)
+			(xy 62.23 125.73) (xy 62.23 128.27)
 		)
 		(stroke
 			(width 0)
@@ -15645,7 +15880,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 370.84 148.59 0)
+		(at 62.23 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15656,7 +15891,7 @@
 		(fields_autoplaced yes)
 		(uuid "17261426-5f79-43b8-9897-1efa8f033ca8")
 		(property "Reference" "#PWR041"
-			(at 370.84 154.94 0)
+			(at 62.23 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15667,7 +15902,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 370.84 153.67 0)
+			(at 62.23 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15677,7 +15912,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 370.84 148.59 0)
+			(at 62.23 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15688,7 +15923,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 370.84 148.59 0)
+			(at 62.23 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15699,7 +15934,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 370.84 148.59 0)
+			(at 62.23 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15721,634 +15956,24 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "74xGxx:74AHCT1G126")
-		(at 330.2 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cc4bb873-67b2-4da9-9b11-6b6559aa4a8d")
-		(property "Reference" "U4"
-			(at 332.74 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74AHCT1G126"
-			(at 332.74 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
-			(at 330.2 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
-			(at 330.2 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
-			(at 330.2 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "547b6d1e-2b03-4b07-8724-672ca2d97eb9")
-		)
-		(pin "2"
-			(uuid "f6591f33-ae11-4716-b590-b0100a294031")
-		)
-		(pin "3"
-			(uuid "0e2ed505-6c4c-46e5-bcdb-5f378add8f41")
-		)
-		(pin "4"
-			(uuid "fd3134ef-74a1-4adc-985e-c1dfba68a96b")
-		)
-		(pin "5"
-			(uuid "bad0b822-d045-4f0f-89ce-daf687e3a730")
-		)
-		(instances
-			(project "nano_original"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 330.2 91.44) (xy 330.2 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00df7711-59be-4e2b-9cfa-555f33c8bab8")
-	)
-	(wire
-		(pts
-			(xy 314.96 101.6) (xy 312.42 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b0fee12-17d2-4e88-961b-6792baa54bc1")
-	)
-	(label "DTR"
-		(at 312.42 101.6 180)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right bottom)
-		)
-		(uuid "eed1e9de-3df8-4201-b1e6-e35349520ccf")
-	)
-	(wire
-		(pts
-			(xy 325.12 111.76) (xy 325.12 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "603e96c7-bc4a-4451-bb91-bebd41899200")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 325.12 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d42bbb09-5152-42f8-83b0-099746d10f3e")
-		(property "Reference" "#PWR043"
-			(at 325.12 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 325.12 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 325.12 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 325.12 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8d4b9631-1642-4452-95aa-f08cf57df3f4")
-		)
-		(instances
-			(project "nano_original"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 101.6) (xy 345.44 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1082d33b-a013-458b-9909-e33ed3f3d09e")
-	)
-	(label "DTR_5V"
-		(at 345.44 101.6 0)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left bottom)
-		)
-		(uuid "a38b5d3b-17bd-455e-b9a7-5667520d147a")
-	)
-	(wire
-		(pts
-			(xy 325.12 91.44) (xy 325.12 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30c78a95-939d-4bc5-ae5f-dafd2ca57a47")
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 325.12 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "40aa3b2b-228a-46d4-94f7-624faefb0937")
-		(property "Reference" "#PWR044"
-			(at 325.12 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 325.12 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 325.12 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 325.12 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cfbef62e-b811-4da0-b5c5-69c2d8ea4869")
-		)
-		(instances
-			(project "nano_original"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "#PWR044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74AHCT1G125")
-		(at 330.2 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5ebc8ab7-f68f-4da5-9d44-e924ce5e5016")
-		(property "Reference" "U5"
-			(at 332.74 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74AHCT1G125"
-			(at 332.74 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
-			(at 330.2 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
-			(at 330.2 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
-			(at 330.2 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ad4061e1-ef2c-4271-9424-f64e46f6c5e0")
-		)
-		(pin "2"
-			(uuid "d942da81-2bdd-4022-92e4-b35a55ce3cc1")
-		)
-		(pin "3"
-			(uuid "2351977a-596b-4fe7-8e82-7caf4f099ee3")
-		)
-		(pin "4"
-			(uuid "849509df-af76-43ca-8ae1-44e02070f4e7")
-		)
-		(pin "5"
-			(uuid "69b5b29b-ec19-4f25-8b81-688112701918")
-		)
-		(instances
-			(project "nano_original"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 330.2 132.08) (xy 330.2 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "197ea24e-944d-4339-b57d-fbc1ebf5b2b5")
-	)
-	(wire
-		(pts
-			(xy 314.96 142.24) (xy 312.42 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0df2ac7a-c033-42ee-9488-6e04cd7e02e3")
-	)
-	(label "FT_TXD"
-		(at 312.42 142.24 180)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right bottom)
-		)
-		(uuid "4c428f60-911e-43f2-b030-8d8325c924df")
-	)
-	(wire
-		(pts
-			(xy 325.12 152.4) (xy 325.12 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3478a69-5ada-4f28-aa95-ca62a035b20e")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 325.12 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f155798b-c409-4c10-a02d-ecdab9465ea6")
-		(property "Reference" "#PWR046"
-			(at 325.12 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 325.12 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 325.12 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 325.12 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3ffb6378-e906-48a5-a752-e9a3acd56536")
-		)
-		(instances
-			(project "nano_original"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "#PWR046")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 142.24) (xy 345.44 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06ae3802-1b85-46b8-b554-0a7d7bf1c7cd")
-	)
-	(label "RX"
-		(at 345.44 142.24 0)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left bottom)
-		)
-		(uuid "7e6275a6-2581-41c8-84c1-00f1097c2b5e")
-	)
-	(wire
-		(pts
-			(xy 325.12 132.08) (xy 325.12 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56a8aa75-e1e6-4d89-85c0-f660687e65b8")
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 325.12 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a1cb7e17-e157-4f2e-9e06-a52803915774")
-		(property "Reference" "#PWR047"
-			(at 325.12 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 325.12 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 325.12 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 325.12 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "725f2c04-8723-4193-b7b4-2159d642c9c4")
-		)
-		(instances
-			(project "nano_original"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 	(symbol
 		(lib_id "Device:C")
 		(at 388.62 101.6 0)
@@ -17171,9 +16796,11 @@
 		)
 		(uuid "fd0e3016-b07d-43a9-aa7b-e8ffcb92088e")
 	)
+
+
 	(symbol
-		(lib_id "power:+5V")
-		(at 330.2 88.9 0)
+		(lib_id "Logic_LevelTranslator:SN74LV1T34DCK")
+		(at 330.2 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17181,56 +16808,56 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e6a1ca30-7206-4a2e-9039-d214dc30fdbf")
-		(property "Reference" "#PWR054"
-			(at 330.2 92.71 0)
-			(hide yes)
+		(uuid "41c7be95-610b-4fc7-9341-811142a6bb54")
+		(property "Reference" "U4"
+			(at 335.28 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+5V"
-			(at 330.2 83.82 0)
+		(property "Value" "SN74LV1T34DCK"
+			(at 335.28 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 330.2 88.9 0)
-			(hide yes)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+			(at 350.52 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 330.2 88.9 0)
-			(hide yes)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf"
+			(at 320.04 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 330.2 88.9 0)
-			(hide yes)
+		(property "Description" "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-353"
+			(at 330.2 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17238,20 +16865,62 @@
 			)
 		)
 		(pin "1"
-			(uuid "446b5719-8c33-480f-a7eb-1c89df50dc37")
+			(uuid "468e5850-a619-430e-88bd-515430a7d151")
+		)
+		(pin "2"
+			(uuid "92df0451-e041-42f7-bfec-227df57c8e96")
+		)
+		(pin "3"
+			(uuid "04a1a680-237c-45ad-b80b-45b60522271a")
+		)
+		(pin "4"
+			(uuid "d765d0fe-3e6a-4bc7-a067-a2b108ff00fc")
+		)
+		(pin "5"
+			(uuid "343adabd-66d3-44ed-8bad-5b060cc72773")
 		)
 		(instances
 			(project "nano_original"
 				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "#PWR054")
+					(reference "U4")
 					(unit 1)
 				)
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 322.58 101.6) (xy 320.04 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "850886bd-083c-428b-b24c-8857cdca6022")
+	)
+	(label "DTR"
+		(at 320.04 101.6 180)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify right bottom)
+		)
+		(uuid "99defc96-ac4b-4542-8be6-74b89eea38de")
+	)
+	(wire
+		(pts
+			(xy 330.2 109.22) (xy 330.2 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11b0f406-d46d-4107-85c0-48697ec37c06")
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 330.2 129.54 180)
+		(at 330.2 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17260,9 +16929,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0c092d59-dc62-4f84-907c-3207d84da711")
-		(property "Reference" "#PWR056"
-			(at 330.2 123.19 0)
+		(uuid "bdeccab4-b9e3-4229-9b2d-4dd33b0d2dcd")
+		(property "Reference" "#PWR054"
+			(at 330.2 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17273,7 +16942,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 330.2 124.46 0)
+			(at 330.2 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17283,7 +16952,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 330.2 129.54 0)
+			(at 330.2 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17294,7 +16963,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 330.2 129.54 0)
+			(at 330.2 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17305,7 +16974,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 330.2 129.54 0)
+			(at 330.2 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17316,12 +16985,426 @@
 			)
 		)
 		(pin "1"
-			(uuid "978f3f05-0809-4396-802b-80fdea787f6c")
+			(uuid "c9205564-a799-4c88-95d2-b7c0c87a3513")
+		)
+		(instances
+			(project "nano_original"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 337.82 101.6) (xy 340.36 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc320ce0-0ead-4324-be6b-434380912654")
+	)
+	(label "DTR_5V"
+		(at 340.36 101.6 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "a23f6ade-f69b-43cf-b6e8-8bd3b1d19aef")
+	)
+	(wire
+		(pts
+			(xy 330.2 93.98) (xy 330.2 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46fa80d4-8af5-47a2-a35b-1c1f1b2e9174")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 330.2 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5068dc26-9331-4bf3-8886-6a122af7b070")
+		(property "Reference" "#PWR055"
+			(at 330.2 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 330.2 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 330.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5575e234-5bba-4c62-9b94-87f236c06074")
+		)
+		(instances
+			(project "nano_original"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Logic_LevelTranslator:SN74LV1T34DCK")
+		(at 330.2 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a8f857b-b604-46b3-86e4-6db05c550e9a")
+		(property "Reference" "U5"
+			(at 335.28 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LV1T34DCK"
+			(at 335.28 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+			(at 350.52 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf"
+			(at 320.04 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-353"
+			(at 330.2 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20d5e3ad-164e-412f-a294-7cad44848411")
+		)
+		(pin "2"
+			(uuid "4c4ac332-ebcd-4185-9c00-a41b5270797c")
+		)
+		(pin "3"
+			(uuid "73238255-0083-47c9-9c80-f3d5485d10e1")
+		)
+		(pin "4"
+			(uuid "254581e4-30a7-49ce-bdd9-dcedef12d030")
+		)
+		(pin "5"
+			(uuid "f1c3cc48-9b96-4c98-b71d-170e60a73737")
+		)
+		(instances
+			(project "nano_original"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 322.58 142.24) (xy 320.04 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44331eec-b0fe-4d9c-8933-af24b5596f2c")
+	)
+	(label "FT_TXD"
+		(at 320.04 142.24 180)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify right bottom)
+		)
+		(uuid "d5d9b029-e881-4913-9d54-b31668d4acd2")
+	)
+	(wire
+		(pts
+			(xy 330.2 149.86) (xy 330.2 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a871a5e2-bcfe-4c2c-9b80-2d90396bbde6")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 330.2 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ffb7776-ba1a-4846-a328-bb8d538ad921")
+		(property "Reference" "#PWR056"
+			(at 330.2 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 330.2 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 330.2 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23c9aca2-131c-40a7-afdf-bb661616ca59")
 		)
 		(instances
 			(project "nano_original"
 				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
 					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 337.82 142.24) (xy 340.36 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6aa9ee0-31de-4827-a0dc-a4c7c3bd1ee4")
+	)
+	(label "RX"
+		(at 340.36 142.24 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e62972e-b675-460c-b7c2-85d4975519fd")
+	)
+	(wire
+		(pts
+			(xy 330.2 134.62) (xy 330.2 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d20020c-c8ca-4b1b-a7e8-8f9a321ed25c")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 330.2 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "138302e1-5f97-4fcc-8360-eafe7ba15fdb")
+		(property "Reference" "#PWR057"
+			(at 330.2 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 330.2 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 330.2 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7439f0f2-1ae4-4e4a-af44-ffca25949903")
+		)
+		(instances
+			(project "nano_original"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)

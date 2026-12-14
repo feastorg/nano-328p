@@ -24,6 +24,5 @@
 "U1","LM1117MP-5.0","Package_TO_SOT_SMD:SOT-223-3_TabPin2","http://www.ti.com/lit/ds/symlink/lm1117.pdf","800mA Low-Dropout Linear Regulator, 5.0V fixed output, SOT-223","1","","",""
 "U2","FT231XS","Package_SO:SSOP-20_3.9x8.7mm_P0.635mm","https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT231X.pdf","Full Speed USB to Full Handshake UART, SSOP-20","1","","",""
 "U3","ATmega328P-MUR","Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm","http://ww1.microchip.com/downloads/en/DeviceDoc/ATmega328_P%20AVR%20MCU%20with%20picoPower%20Technology%20Data%20Sheet%2040001984A.pdf","20MHz, 32kB Flash, 2kB SRAM, 1kB EEPROM, QFN-32","1","","",""
-"U4","74AHCT1G126","Package_TO_SOT_SMD:SOT-353_SC-70-5","http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf","Single Buffer Gate Tri-State, Low-Voltage CMOS","1","","",""
-"U5","74AHCT1G125","Package_TO_SOT_SMD:SOT-353_SC-70-5","http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf","Single Buffer Gate Tri-State, Low-Voltage CMOS","1","","",""
+"U4,U5","SN74LV1T34DCK","Package_TO_SOT_SMD:SOT-353_SC-70-5","https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf","Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-353","2","","",""
 "Y1","16MHz","Crystal:Resonator_SMD_Murata_CSTxExxV-3Pin_3.0x1.1mm","~","Three pin ceramic resonator","1","","",""
