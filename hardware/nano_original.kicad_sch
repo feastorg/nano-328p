@@ -5476,12 +5476,38 @@
 		(uuid "baf6b9c7-ce14-471d-90dc-51e6acebc006")
 	)
 	(no_connect
-		(at 113.03 100.33)
-		(uuid "bd2d8ab8-3730-4d76-9ef3-b8719c07afd7")
-	)
-	(no_connect
 		(at 113.03 95.25)
 		(uuid "bf00ab74-b8ec-473e-ae43-a9e8cc3c19f1")
+	)
+	(wire
+		(pts
+			(xy 232.41 124.46) (xy 260.35 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ab7608-5b57-4894-9d47-78a365085a7c")
+	)
+	(wire
+		(pts
+			(xy 113.03 100.33) (xy 116.84 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f71227a0-6e6a-43f2-908a-15e27e837be7")
+	)
+	(wire
+		(pts
+			(xy 124.46 100.33) (xy 132.08 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5a6532f-4432-46a2-89b8-1083807fb6f2")
 	)
 	(wire
 		(pts
@@ -5532,16 +5558,6 @@
 			(type default)
 		)
 		(uuid "0359ef87-c301-477a-9b4f-a5514c508cfc")
-	)
-	(wire
-		(pts
-			(xy 243.84 124.46) (xy 232.41 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07c64fa2-1377-455d-a164-0cdf721323c2")
 	)
 	(wire
 		(pts
@@ -7097,16 +7113,6 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 124.46) (xy 251.46 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9944e2a-edcb-4c5d-83f5-3a41badfd554")
-	)
-	(wire
-		(pts
 			(xy 76.2 24.13) (xy 91.44 24.13)
 		)
 		(stroke
@@ -7224,6 +7230,16 @@
 			(type default)
 		)
 		(uuid "fda207e2-4a38-4aa8-845e-758845f933be")
+	)
+	(label "RESET"
+		(at 132.08 100.33 180)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify right bottom)
+		)
+		(uuid "28c60c82-cde1-4438-b0d2-f661235b86bb")
 	)
 	(label "D5"
 		(at 21.59 41.91 0)
@@ -14014,7 +14030,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 247.65 124.46 90)
+		(at 120.65 100.33 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -14025,7 +14041,7 @@
 		(dnp no)
 		(uuid "e6b9e408-5643-47c0-8425-01ddf0f56b5f")
 		(property "Reference" "C9"
-			(at 248.158 118.618 90)
+			(at 121.158 94.488 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14036,7 +14052,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 249.9361 120.65 90)
+			(at 122.936 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14047,7 +14063,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 251.46 125.4252 0)
+			(at 124.46 101.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14058,7 +14074,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 124.46 0)
+			(at 120.65 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14069,7 +14085,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 247.65 124.46 0)
+			(at 120.65 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
