@@ -22,7 +22,8 @@ ATmega328P-MUR, FT231XS USB-UART on Micro-B, 43.2 × 18 mm, two layers, parts on
 - R4, 10k from TXD to +5V, holds U5's input high while the FT231X is in reset, when its UART
   pins are tri-stated. No 3.3 V copper reaches U5, and the FT231X's I/O pins tolerate 5.8 V
   when high-impedance (FTDI FT_000565 v1.8, Table 5.1).
-- The upper LED, D4 (green), shows RX; the lower one, D3 (red), shows TX.
+- The upper LED, D4 (green), shows RX; the lower one, D3 (red), shows TX. Below them, D5
+  (orange) is L on D13 and D1 (green) is ON.
 
 ## Bench bring-up
 
