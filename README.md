@@ -23,7 +23,7 @@ ATmega328P-MUR, FT231XS USB-UART on Micro-B, 43.2 × 18 mm, two layers, parts on
   pins are tri-stated. No 3.3 V copper reaches U5, and the FT231X's I/O pins tolerate 5.8 V
   when high-impedance (FTDI FT_000565 v1.8, Table 5.1).
 - The upper LED, D4 (green), shows RX; the lower one, D3 (red), shows TX. Below them, D5
-  (orange) is L on D13 and D1 (green) is ON.
+  (yellow) is L on D13 and D1 (green) is ON.
 
 ## Bench bring-up
 
@@ -51,6 +51,10 @@ kicad-cli sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,LC
 - J1 (Micro-B, Amphenol 10118193-0001LF) is SMT with two through-hole shield legs ("2 DIP
   legs" in Amphenol's table). JLC places it; the legs need through-hole soldering, by JLC's
   through-hole service or by hand.
+  Amphenol supplies it on tape and reel, so pin-in-paste reflow may cover the legs; check the
+  first boards.
+- Keep VIN at 12 V or below. C15 is an MnO2 tantalum rated 25 V, and its surge derating to
+  50 % for a hot-plugged input allows 12.5 V; 15 V would be 60 %.
 
 ## Before ordering
 
