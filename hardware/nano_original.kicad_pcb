@@ -135,7 +135,8 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(property "SOURCE_STAMP" "UNSTAMPED")
+	(property "SOURCE_STAMP_PATH" "UNSTAMPED")
+	(property "SOURCE_STAMP_REV" "UNSTAMPED")
 	(footprint "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0146940b-2b35-4614-a03c-16eef9105ca1")
@@ -15178,6 +15179,17 @@
 		(layer "Edge.Cuts")
 		(uuid "bb562b88-e691-4e3d-8a53-69b25389a4aa")
 	)
+	(gr_text "${SOURCE_STAMP_REV}"
+		(at 80.65 87.825 0)
+		(layer "F.SilkS")
+		(uuid "70f5507b-6675-4546-b109-33ef64199b0f")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "nano-328p"
 		(at 94.05 83.05 90)
 		(layer "F.SilkS")
@@ -15187,6 +15199,18 @@
 				(size 1.2 1.2)
 				(thickness 0.2)
 			)
+		)
+	)
+	(gr_text "${SOURCE_STAMP_PATH}"
+		(at 71.3 77.85 0)
+		(layer "B.SilkS")
+		(uuid "3c3c4666-2c5e-4022-b412-41b54812c826")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.15)
+			)
+			(justify mirror)
 		)
 	)
 	(dimension
