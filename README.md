@@ -83,8 +83,10 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
 
-1. Build and order sheet: waits for main's Docs Pipeline build of this pipeline, whose
-   `nano-328p_JLC_order.md` gives the commit for the line above.
+1. Build and order sheet: passed on 497e426, 2026-12-15. Main's Docs Pipeline run
+   [49556387176](https://github.com/feastorg/nano-328p/actions/runs/49556387176) passed every
+   job, and its `nano-328p_JLC_order.md` reads `Ready to order`, stamp
+   `github.com/feastorg/nano-328p r1 497e426`.
 2. BOM: passed. `validate_board.py --prefab`: 38 fitted parts (35 SMD), 0 not ready to order.
    `jlc_align.py check`: 35 JLC parts, 23 C-numbers, 6 with a correction. In JLC's placement
    preview, D1, D4 and D5 show JLC's pin-1 dot on the anode pad: that is expected, so do not
@@ -94,10 +96,11 @@ On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
    a lib_symbol_mismatch.
 4. Case and outline: does not apply. A Grain has no case format.
 5. Footprints: passed. Every footprint was compared with its maker's land pattern: no pin-1 or
-   numbering error, and every pad covers its leads. Minor deviations, kept: U4 and U5's pad rows
-   1.675 mm apart against TI's 2.2 mm, U1 and D3, F1's pad gap 0.70 mm against Bourns' 1.00 mm,
-   RN1 and RN2 on the CAT16 pattern, and the 0402/0805 hand-solder pad sizes. J1 matches JLC's
-   EasyEDA footprint and waits for a re-check against Amphenol's own drawing.
+   numbering error, and every pad covers its leads. Minor deviations, kept: U4/U5 pad rows
+   1.675 mm apart against TI's 2.2; U1 (SOT-223) and D3 on KiCad's hand-solder pads, larger than
+   the makers' lands; F1's pad gap 0.70 against Bourns' 1.00; RN1/RN2 on Bourns' CAT16 pattern;
+   0402/0805 at hand-solder sizes. J1 matches JLC's EasyEDA footprint and waits for a re-check
+   against Amphenol's own drawing.
    The JLC parts' pads also match JLC's footprints (`jlc_align.py`, residual 0.26 mm or less,
    U4 and U5 at 0.257).
 6. Silkscreen: passed. The J2 and J3 labels and J4's pin 1 match the schematic's nets; the
@@ -106,7 +109,11 @@ On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
 7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open. #8, a spike on
    placing every JLC part on one side, is open too; it does not hold up r1, which is ordered
    two-sided.
-8. Renders: wait for sign-off of the build's `board_top.png` and `board_bottom.png`.
+8. Renders: wait for sign-off of the build's renders on the board's site:
+   - [board top](https://feastorg.github.io/nano-328p/renders/board_top.png)
+   - [board bottom](https://feastorg.github.io/nano-328p/renders/board_bottom.png)
+   - [JLC panel top](https://feastorg.github.io/nano-328p/kibot/nano-328p_JLC_panel_top.png)
+   - [JLC panel bottom](https://feastorg.github.io/nano-328p/kibot/nano-328p_JLC_panel_bottom.png)
 
 ## Development
 
