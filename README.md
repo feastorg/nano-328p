@@ -36,13 +36,12 @@ parts the tracks leave:
 - U4 and U5 (SC-70-5): 0.35 mm pads at 0.65 mm pitch, 0.30 mm apart.
 
 The lanes that leave them, such as the B.Cu lanes above U2, run at 0.4 mm pitch. Of the board's
-244 track segments at 0.2 mm, 68 would break the 0.2 mm clearance if widened to 0.25 mm: 54
-against another track, 7 against a pad and 7 against a via. The Power class (+5V, VIN, VUSB and
+244 track segments at 0.2 mm, 65 would break the 0.2 mm clearance if widened to 0.25 mm: 55
+against another track, 3 against a pad and 7 against a via. The Power class (+5V, VIN, VUSB and
 J1's VBUS) is 0.4 mm. JLC's 2-layer minimums are 0.10 mm track and 0.10 mm spacing, and a 0.15 mm
 via hole in a 0.25 mm via
 ([capabilities](https://jlcpcb.com/capabilities/pcb-capabilities), 2026-12-15); these rules are
-at least twice that. The fleet's checks have no netclass rule, and the Grain manifest cannot
-hold this exception, so it is recorded here.
+at least twice that.
 
 ## Bench bring-up
 
