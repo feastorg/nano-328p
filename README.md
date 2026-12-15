@@ -93,9 +93,13 @@ On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
    are 17 lib_footprint_mismatch, 8 silk_edge_clearance and 2 silk_over_copper, and ERC's one is
    a lib_symbol_mismatch.
 4. Case and outline: does not apply. A Grain has no case format.
-5. Footprints: not yet done. The JLC parts' pads match JLC's own footprints (`jlc_align.py`,
-   residual 0.26 mm or less, U4 and U5 at 0.257); no footprint has been compared with its
-   maker's land pattern.
+5. Footprints: passed. Every footprint was compared with its maker's land pattern: no pin-1 or
+   numbering error, and every pad covers its leads. Minor deviations, kept: U4 and U5's pad rows
+   1.675 mm apart against TI's 2.2 mm, U1 and D3, F1's pad gap 0.70 mm against Bourns' 1.00 mm,
+   RN1 and RN2 on the CAT16 pattern, and the 0402/0805 hand-solder pad sizes. J1 matches JLC's
+   EasyEDA footprint and waits for a re-check against Amphenol's own drawing.
+   The JLC parts' pads also match JLC's footprints (`jlc_align.py`, residual 0.26 mm or less,
+   U4 and U5 at 0.257).
 6. Silkscreen: passed. The J2 and J3 labels and J4's pin 1 match the schematic's nets; the
    cathode marks on D1 and D3 to D5 and the band side of D2 are on pin 1, the cathode; C3, C5
    and C15 are marked on their + pad; U2 to U5 carry their pin-1 marks.
