@@ -86,18 +86,22 @@ On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
 1. Build and order sheet: waits for main's Docs Pipeline build of this pipeline, whose
    `nano-328p_JLC_order.md` gives the commit for the line above.
 2. BOM: passed. `validate_board.py --prefab`: 38 fitted parts (35 SMD), 0 not ready to order.
-   `jlc_align.py check`: 35 JLC parts, 23 C-numbers, 6 with a correction. D1, D4 and D5 (JLC's
-   pin-1 mark on the other terminal) and D2 (cathode band) are to be checked in JLC's preview.
+   `jlc_align.py check`: 35 JLC parts, 23 C-numbers, 6 with a correction. In JLC's placement
+   preview, D1, D4 and D5 show JLC's pin-1 dot on the anode pad: that is expected, so do not
+   rotate them. D2's big body must sit on its big pad.
 3. DRC and ERC: passed. All severities: 0 errors, 0 unconnected, 0 parity; DRC's 27 warnings
    are 17 lib_footprint_mismatch, 8 silk_edge_clearance and 2 silk_over_copper, and ERC's one is
    a lib_symbol_mismatch.
 4. Case and outline: does not apply. A Grain has no case format.
 5. Footprints: not yet done. The JLC parts' pads match JLC's own footprints (`jlc_align.py`,
-   residual 0.25 mm or less); no footprint has been compared with its maker's land pattern.
+   residual 0.26 mm or less, U4 and U5 at 0.257); no footprint has been compared with its
+   maker's land pattern.
 6. Silkscreen: passed. The J2 and J3 labels and J4's pin 1 match the schematic's nets; the
    cathode marks on D1 and D3 to D5 and the band side of D2 are on pin 1, the cathode; C3, C5
    and C15 are marked on their + pad; U2 to U5 carry their pin-1 marks.
-7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open.
+7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open. #8, a spike on
+   placing every JLC part on one side, is open too; it does not hold up r1, which is ordered
+   two-sided.
 8. Renders: wait for sign-off of the build's `board_top.png` and `board_bottom.png`.
 
 ## Development
