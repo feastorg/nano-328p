@@ -83,10 +83,9 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
 
-1. Build and order sheet: passed on 497e426, 2026-12-15. Main's Docs Pipeline run
-   [49556387176](https://github.com/feastorg/nano-328p/actions/runs/49556387176) passed every
-   job, and its `nano-328p_JLC_order.md` reads `Ready to order`, stamp
-   `github.com/feastorg/nano-328p r1 497e426`.
+1. Build and order sheet: waits for main's Docs Pipeline build of the move to bread-infra
+   v1.21.2 (5.5 mm panel tabs), whose `nano-328p_JLC_order.md` gives the commit for the line
+   above.
 2. BOM: passed. `validate_board.py --prefab`: 38 fitted parts (35 SMD), 0 not ready to order.
    `jlc_align.py check`: 35 JLC parts, 23 C-numbers, 6 with a correction. In JLC's placement
    preview, D1, D4 and D5 show JLC's pin-1 dot on the anode pad: that is expected, so do not
