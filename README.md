@@ -81,6 +81,8 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 - [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
 
+The box stays unticked: check 7 waits on #6, live stock checked at order time.
+
 On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
 
 1. Build and order sheet: passed on 4b4e7f3, 2026-12-15, with bread-infra v1.21.2 (5.5 mm panel
@@ -110,7 +112,8 @@ On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
 7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open. #8, a spike on
    placing every JLC part on one side, is open too; it does not hold up r1, which is ordered
    two-sided.
-8. Renders: wait for sign-off of the build's renders on the board's site:
+8. Renders: passed. The owner signed off the renders of main's build at 4b4e7f3 on 2026-12-15,
+   on the board's site:
    - [board top](https://feastorg.github.io/nano-328p/renders/board_top.png)
    - [board bottom](https://feastorg.github.io/nano-328p/renders/board_bottom.png)
    - [JLC panel top](https://feastorg.github.io/nano-328p/kibot/nano-328p_JLC_panel_top.png)
