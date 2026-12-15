@@ -25,6 +25,24 @@ ATmega328P-MUR, FT231XS USB-UART on Micro-B, 43.2 × 18 mm, two layers, parts on
 - The upper LED, D4 (green), shows RX; the lower one, D3 (red), shows TX. Below them, D5
   (yellow) is L on D13 and D1 (green) is ON.
 
+## Design rules
+
+The Default netclass here is 0.2 mm track and 0.2 mm clearance, with 0.6/0.3 mm vias. That is
+narrower than the fleet baseline's 0.25 mm track at 0.2 mm clearance, because of the fine-pitch
+parts the tracks leave:
+
+- U3 (ATmega328P, QFN-32): 0.25 mm pads at 0.5 mm pitch, 0.25 mm apart.
+- U2 (FT231XS, SSOP-20): 0.4 mm pads at 0.635 mm pitch, 0.235 mm apart.
+- U4 and U5 (SC-70-5): 0.35 mm pads at 0.65 mm pitch, 0.30 mm apart.
+
+The lanes that leave them, such as the B.Cu lanes above U2, run at 0.4 mm pitch. Of the board's
+244 track segments at 0.2 mm, 65 would break the 0.2 mm clearance if widened to 0.25 mm: 55
+against another track, 3 against a pad and 7 against a via. The Power class (+5V, VIN, VUSB and
+J1's VBUS) is 0.4 mm. JLC's 2-layer minimums are 0.10 mm track and 0.10 mm spacing, and a 0.15 mm
+via hole in a 0.25 mm via
+([capabilities](https://jlcpcb.com/capabilities/pcb-capabilities), 2026-12-15); these rules are
+at least twice that.
+
 ## Bench bring-up
 
 Check these on the first boards:
