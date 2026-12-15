@@ -81,9 +81,32 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 - [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
 
+On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
+
+1. Build and order sheet: waits for main's Docs Pipeline build of this pipeline, whose
+   `nano-328p_JLC_order.md` gives the commit for the line above.
+2. BOM: passed. `validate_board.py --prefab`: 38 fitted parts (35 SMD), 0 not ready to order.
+   `jlc_align.py check`: 35 JLC parts, 23 C-numbers, 6 with a correction. D1, D4 and D5 (JLC's
+   pin-1 mark on the other terminal) and D2 (cathode band) are to be checked in JLC's preview.
+3. DRC and ERC: passed. All severities: 0 errors, 0 unconnected, 0 parity; DRC's 27 warnings
+   are 17 lib_footprint_mismatch, 8 silk_edge_clearance and 2 silk_over_copper, and ERC's one is
+   a lib_symbol_mismatch.
+4. Case and outline: does not apply. A Grain has no case format.
+5. Footprints: not yet done. The JLC parts' pads match JLC's own footprints (`jlc_align.py`,
+   residual 0.25 mm or less); no footprint has been compared with its maker's land pattern.
+6. Silkscreen: passed. The J2 and J3 labels and J4's pin 1 match the schematic's nets; the
+   cathode marks on D1 and D3 to D5 and the band side of D2 are on pin 1, the cathode; C3, C5
+   and C15 are marked on their + pad; U2 to U5 carry their pin-1 marks.
+7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open.
+8. Renders: wait for sign-off of the build's `board_top.png` and `board_bottom.png`.
+
 ## Development
 
-`just check` runs ERC and DRC (with schematic parity) on the board and fails on any error.
+`just check` runs ERC and DRC (with schematic parity) on the board with kicad-cli and fails on any
+error; it is the quick local gate. `hardware/Makefile` is bread-infra's KiBot build, which CI
+runs: `make -C hardware erc`, `drc`, `sch_fab` and `pcb_fab` need KiBot and, for `pcb_fab`, a
+bread-infra clone (`INFRA=`). On every pull request the Docs Pipeline runs bread-infra's manifest
+and board validators, KiBot's ERC, DRC and fabrication outputs, and the `ok` gate over them.
 
 ## References
 
