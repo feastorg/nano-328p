@@ -2241,7 +2241,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4438,7 +4438,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "4.7u 16V"
+		(property "Value" "4.7u 16V Ta"
 			(at 0 -1.75 90)
 			(layer "B.Fab")
 			(uuid "6a1a47fd-8652-4d05-be33-352f2e37c27a")
@@ -4450,7 +4450,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheets.kyocera-avx.com/TAJ.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -5647,7 +5647,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/mf-fsmf.pdf"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -6507,7 +6507,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "4.7u 25V"
+		(property "Value" "4.7u 25V Ta"
 			(at 0 -1.75 180)
 			(layer "B.Fab")
 			(uuid "b8c4ff6b-ece6-4ef6-89e0-cf00992068ad")
@@ -8426,7 +8426,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/88915/ss1p3l.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -11005,7 +11005,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10u 16V"
+		(property "Value" "10u 16V Ta"
 			(at 0 -1.75 180)
 			(layer "B.Fab")
 			(uuid "e1636a87-03d3-409b-9b6e-61605ec02fb7")
