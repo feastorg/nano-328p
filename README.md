@@ -35,11 +35,9 @@ parts the tracks leave:
 - U2 (FT231XS, SSOP-20): 0.4 mm pads at 0.635 mm pitch, 0.235 mm apart.
 - U4 and U5 (SC-70-5): 0.35 mm pads at 0.65 mm pitch, 0.30 mm apart.
 
-The lanes that leave them, such as the B.Cu lanes above U2, run at 0.4 mm pitch. Of the board's
-244 track segments at 0.2 mm, 65 would break the 0.2 mm clearance if widened to 0.25 mm: 55
-against another track, 3 against a pad and 7 against a via. The Power class (+5V, VIN, VUSB and
-J1's VBUS) is 0.4 mm. JLC's 2-layer minimums are 0.10 mm track and 0.10 mm spacing, and a 0.15 mm
-via hole in a 0.25 mm via
+The lanes that leave them, such as the B.Cu lanes above U2, run at 0.4 mm pitch; the board has
+243 track segments at 0.2 mm. The Power class (+5V, VIN, VUSB and J1's VBUS) is 0.4 mm. JLC's
+2-layer minimums are 0.10 mm track and 0.10 mm spacing, and a 0.15 mm via hole in a 0.25 mm via
 ([capabilities](https://jlcpcb.com/capabilities/pcb-capabilities), 2026-12-15); these rules are
 at least twice that.
 
@@ -52,6 +50,17 @@ Check these on the first boards:
 - 3V3OUT with the board on VIN only.
 - The RX and TX LEDs in the dark with the UART idle: their anodes are on +5V and the off-state
   leakage of the CBUS pins (up to 10 uA) could make them glow.
+- A +5V load step on VIN power, with a scope on +5V for LM1117 ringing: C1 (1 uF ceramic) sits
+  nearer U1's tab than C3, the tantalum the LM1117 relies on for stability.
+- Plug-in on a hub: about 18 uF loads VBUS at plug-in, against USB 2.0's 10 uF.
+
+## Power
+
+- VIN budget: U1 drops VIN to 5 V linearly, so at VIN 12 V each 100 mA drawn from +5V is 0.7 W
+  in U1's SOT-223.
+- Inherited from the Arduino Nano:
+  - The 3.3V header pin is the FT231X's 3V3OUT: 50 mA, shared with the chip's own VCCIO.
+  - On USB power, +5V back-feeds about 4.3 V onto VIN through the LM1117.
 
 ## Bill of materials
 
@@ -83,10 +92,12 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 The box stays unticked: check 7 waits on #6, live stock checked at order time.
 
-On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
+On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1. PR #26 changed the
+copper, silkscreen, source stamps and D1's position after 4b4e7f3, so checks 1, 6 and 8 are
+pending main's build of PR #26.
 
-1. Build and order sheet: passed on 4b4e7f3, 2026-12-15, with bread-infra v1.21.2 (5.5 mm panel
-   tabs). Main's Docs Pipeline run
+1. Build and order sheet: pending main's build of PR #26. It last passed on 4b4e7f3, 2026-12-15,
+   with bread-infra v1.21.2 (5.5 mm panel tabs): main's Docs Pipeline run
    [49564212133](https://github.com/feastorg/nano-328p/actions/runs/49564212133) passed every
    job, and its `nano-328p_JLC_order.md` reads `Ready to order`, stamp
    `github.com/feastorg/nano-328p r1 4b4e7f3`.
@@ -103,17 +114,19 @@ On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
    1.675 mm apart against TI's 2.2; U1 (SOT-223) and D3 on KiCad's hand-solder pads, larger than
    the makers' lands; F1's pad gap 0.70 against Bourns' 1.00; RN1/RN2 on Bourns' CAT16 pattern;
    0402/0805 at hand-solder sizes. J1 matches JLC's EasyEDA footprint and waits for a re-check
-   against Amphenol's own drawing.
+   against Amphenol's own drawing (#28).
    The JLC parts' pads also match JLC's footprints (`jlc_align.py`, residual 0.26 mm or less,
    U4 and U5 at 0.257).
-6. Silkscreen: passed. The J2 and J3 labels and J4's pin 1 match the schematic's nets; the
-   cathode marks on D1 and D3 to D5 and the band side of D2 are on pin 1, the cathode; C3, C5
-   and C15 are marked on their + pad; U2 to U5 carry their pin-1 marks.
-7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open. #8, a spike on
-   placing every JLC part on one side, is open too; it does not hold up r1, which is ordered
-   two-sided.
-8. Renders: passed. The owner signed off the renders of main's build at 4b4e7f3 on 2026-12-15,
-   on the board's site:
+6. Silkscreen: pending main's build of PR #26, which moved labels, stamps and D1. On 4b4e7f3: the
+   J2 and J3 labels and J4's pin 1 match the schematic's nets; the cathode marks on D1 and D3 to
+   D5 and the band side of D2 are on pin 1, the cathode; C3, C5 and C15 are marked on their + pad;
+   U2 to U5 carry their pin-1 marks.
+7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open. Three more are open
+   and do not hold up r1: #8, a spike on placing every JLC part on one side (r1 is ordered
+   two-sided); #27, a USB ESD protector at J1 (r2); and #28, J1 against Amphenol's drawing (r2).
+8. Renders: pending the owner's sign-off of main's build of PR #26, since its copper, silkscreen,
+   stamps and D1 changed. The owner signed off the renders of 4b4e7f3 on 2026-12-15; the board's
+   site holds the latest build:
    - [board top](https://feastorg.github.io/nano-328p/renders/board_top.png)
    - [board bottom](https://feastorg.github.io/nano-328p/renders/board_bottom.png)
    - [JLC panel top](https://feastorg.github.io/nano-328p/kibot/nano-328p_JLC_panel_top.png)
