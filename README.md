@@ -35,11 +35,9 @@ parts the tracks leave:
 - U2 (FT231XS, SSOP-20): 0.4 mm pads at 0.635 mm pitch, 0.235 mm apart.
 - U4 and U5 (SC-70-5): 0.35 mm pads at 0.65 mm pitch, 0.30 mm apart.
 
-The lanes that leave them, such as the B.Cu lanes above U2, run at 0.4 mm pitch. Of the board's
-244 track segments at 0.2 mm, 65 would break the 0.2 mm clearance if widened to 0.25 mm: 55
-against another track, 3 against a pad and 7 against a via. The Power class (+5V, VIN, VUSB and
-J1's VBUS) is 0.4 mm. JLC's 2-layer minimums are 0.10 mm track and 0.10 mm spacing, and a 0.15 mm
-via hole in a 0.25 mm via
+The lanes that leave them, such as the B.Cu lanes above U2, run at 0.4 mm pitch; the board has
+243 track segments at 0.2 mm. The Power class (+5V, VIN, VUSB and J1's VBUS) is 0.4 mm. JLC's
+2-layer minimums are 0.10 mm track and 0.10 mm spacing, and a 0.15 mm via hole in a 0.25 mm via
 ([capabilities](https://jlcpcb.com/capabilities/pcb-capabilities), 2026-12-15); these rules are
 at least twice that.
 
@@ -52,6 +50,17 @@ Check these on the first boards:
 - 3V3OUT with the board on VIN only.
 - The RX and TX LEDs in the dark with the UART idle: their anodes are on +5V and the off-state
   leakage of the CBUS pins (up to 10 uA) could make them glow.
+- A +5V load step on VIN power, with a scope on +5V for LM1117 ringing: C1 (1 uF ceramic) sits
+  nearer U1's tab than C3, the tantalum the LM1117 relies on for stability.
+- Plug-in on a hub: about 18 uF loads VBUS at plug-in, against USB 2.0's 10 uF.
+
+## Power
+
+- VIN budget: U1 drops VIN to 5 V linearly, so at VIN 12 V each 100 mA drawn from +5V is 0.7 W
+  in U1's SOT-223.
+- Inherited from the Arduino Nano:
+  - The 3.3V header pin is the FT231X's 3V3OUT: 50 mA, shared with the chip's own VCCIO.
+  - On USB power, +5V back-feeds about 4.3 V onto VIN through the LM1117.
 
 ## Bill of materials
 
@@ -83,7 +92,9 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 The box stays unticked: check 7 waits on #6, live stock checked at order time.
 
-On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1:
+On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1. Since 4b4e7f3 the
+board files have changed (vias, routing and silkscreen), so checks 1 and 6 wait for main's build
+of the new files.
 
 1. Build and order sheet: passed on 4b4e7f3, 2026-12-15, with bread-infra v1.21.2 (5.5 mm panel
    tabs). Main's Docs Pipeline run
