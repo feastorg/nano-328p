@@ -92,12 +92,12 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 The box stays unticked: check 7 waits on #6, live stock checked at order time.
 
-On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1. Since 4b4e7f3 the
-board files have changed (vias, routing and silkscreen), so checks 1 and 6 wait for main's build
-of the new files.
+On the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1. PR #26 changed the
+copper, silkscreen, source stamps and D1's position after 4b4e7f3, so checks 1, 6 and 8 are
+pending main's build of PR #26.
 
-1. Build and order sheet: passed on 4b4e7f3, 2026-12-15, with bread-infra v1.21.2 (5.5 mm panel
-   tabs). Main's Docs Pipeline run
+1. Build and order sheet: pending main's build of PR #26. It last passed on 4b4e7f3, 2026-12-15,
+   with bread-infra v1.21.2 (5.5 mm panel tabs): main's Docs Pipeline run
    [49564212133](https://github.com/feastorg/nano-328p/actions/runs/49564212133) passed every
    job, and its `nano-328p_JLC_order.md` reads `Ready to order`, stamp
    `github.com/feastorg/nano-328p r1 4b4e7f3`.
@@ -114,17 +114,19 @@ of the new files.
    1.675 mm apart against TI's 2.2; U1 (SOT-223) and D3 on KiCad's hand-solder pads, larger than
    the makers' lands; F1's pad gap 0.70 against Bourns' 1.00; RN1/RN2 on Bourns' CAT16 pattern;
    0402/0805 at hand-solder sizes. J1 matches JLC's EasyEDA footprint and waits for a re-check
-   against Amphenol's own drawing.
+   against Amphenol's own drawing (#28).
    The JLC parts' pads also match JLC's footprints (`jlc_align.py`, residual 0.26 mm or less,
    U4 and U5 at 0.257).
-6. Silkscreen: passed. The J2 and J3 labels and J4's pin 1 match the schematic's nets; the
-   cathode marks on D1 and D3 to D5 and the band side of D2 are on pin 1, the cathode; C3, C5
-   and C15 are marked on their + pad; U2 to U5 carry their pin-1 marks.
-7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open. #8, a spike on
-   placing every JLC part on one side, is open too; it does not hold up r1, which is ordered
-   two-sided.
-8. Renders: passed. The owner signed off the renders of main's build at 4b4e7f3 on 2026-12-15,
-   on the board's site:
+6. Silkscreen: pending main's build of PR #26, which moved labels, stamps and D1. On 4b4e7f3: the
+   J2 and J3 labels and J4's pin 1 match the schematic's nets; the cathode marks on D1 and D3 to
+   D5 and the band side of D2 are on pin 1, the cathode; C3, C5 and C15 are marked on their + pad;
+   U2 to U5 carry their pin-1 marks.
+7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open. Three more are open
+   and do not hold up r1: #8, a spike on placing every JLC part on one side (r1 is ordered
+   two-sided); #27, a USB ESD protector at J1 (r2); and #28, J1 against Amphenol's drawing (r2).
+8. Renders: pending the owner's sign-off of main's build of PR #26, since its copper, silkscreen,
+   stamps and D1 changed. The owner signed off the renders of 4b4e7f3 on 2026-12-15; the board's
+   site holds the latest build:
    - [board top](https://feastorg.github.io/nano-328p/renders/board_top.png)
    - [board bottom](https://feastorg.github.io/nano-328p/renders/board_bottom.png)
    - [JLC panel top](https://feastorg.github.io/nano-328p/kibot/nano-328p_JLC_panel_top.png)
