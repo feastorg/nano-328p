@@ -7,7 +7,7 @@ ATmega328P-MUR, FT231XS USB-UART on Micro-B, 43.2 × 18 mm, two layers, parts on
 
 ## Status
 
-- Revision: r1, not yet ordered.
+- Revision: r1, tagged at 8e157d2, not yet ordered.
 - Known issues: [open issues](https://github.com/feastorg/nano-328p/issues).
 
 ## USB-UART
@@ -88,20 +88,20 @@ kicad-cli sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,LC
 The pre-fab checklist and how to order from JLC are in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
-- [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
+- [x] Pre-fab checklist passed on commit 8e157d2, 2026-12-23, tagged `r1`
 
-The box stays unticked: check 7 waits on #6, live stock checked at order time.
+Checks 3 to 5 ran on the board files as merged by PR #18, 2026-12-15. PR #26 then changed the
+copper, silkscreen, source stamps and D1's position, and check 6 is on its board files. PR #31
+changed only part fields, U2's and J1's: its Gerbers hold the same copper, mask, paste and drill
+objects as bf33247's, and only the commit in the source stamp differs. ERC and DRC ran again on
+PR #31's files with the results in check 3.
 
-Checks 2 to 5 ran on the board files as merged by PR #18, 2026-12-15, with bread-infra v1.21.1.
-PR #26 then changed the copper, silkscreen, source stamps and D1's position; checks 1, 6 and 8
-are on the board files as merged by PR #26 (bf33247).
-
-1. Build and order sheet: passed on bf33247, 2026-12-17. Main's Docs Pipeline run
-   [50221379341](https://github.com/feastorg/nano-328p/actions/runs/50221379341) passed every
-   job, and its `nano-328p_JLC_order.md` reads `Ready to order` for commit bf33247: 35 JLC parts
-   on 24 BOM lines, with D1, D2, D4 and D5 to check first in JLC's placement preview.
+1. Build and order sheet: passed on 8e157d2, 2026-12-23. Main's Docs Pipeline run
+   [51440720149](https://github.com/feastorg/nano-328p/actions/runs/51440720149) passed every
+   job, and its `nano-328p_JLC_order.md` reads `Ready to order` for commit 8e157d2: 34 JLC parts
+   on 23 BOM lines, with D1, D2, D4 and D5 to check first in JLC's placement preview.
 2. BOM: passed. `validate_board.py --prefab`: 38 fitted parts (35 SMD), 0 not ready to order.
-   `jlc_align.py check`: 35 JLC parts, 23 C-numbers, 6 with a correction. In JLC's placement
+   `jlc_align.py check`: 34 JLC parts, 22 C-numbers, 5 with a correction. In JLC's placement
    preview, D1, D4 and D5 show JLC's pin-1 dot on the anode pad: that is expected, so do not
    rotate them. D2's big body must sit on its big pad.
 3. DRC and ERC: passed. All severities: 0 errors, 0 unconnected, 0 parity; DRC's 27 warnings
@@ -120,11 +120,12 @@ are on the board files as merged by PR #26 (bf33247).
    match the schematic's nets; the cathode marks on D1 and D3 to D5 and the band side of D2 are on
    pin 1, the cathode; C3, C5 and C15 are marked on their + pad; U2 to U5 carry their pin-1
    marks.
-7. Open issues: not passed. #6 (sourcing) and #19 (+5V track widths) are open. Three more are open
-   and do not hold up r1: #8, a spike on placing every JLC part on one side (r1 is ordered
-   two-sided); #27, a USB ESD protector at J1 (r2); and #28, J1 against Amphenol's drawing (r2).
-8. Renders: waits for the owner's sign-off of the renders of main's build at bf33247, since PR #26
-   changed the copper, silkscreen, stamps and D1 (the 2026-12-15 sign-off was of 4b4e7f3):
+7. Open issues: passed. #6: every JLC part was in stock on 2026-12-23, the lowest the ATmega328P
+   (C2651951) at 1,215; check again when ordering. #19 (+5V track widths) is about consistency
+   with the netclass, not a fault. #8 (a one-sided layout), #27 (a USB ESD protector) and #28 (J1
+   against Amphenol's drawing) are for r2.
+8. Renders: signed off on 2026-12-23, on bf33247's build. 8e157d2's differ only in the commit in the
+   source stamp:
    - [board top](https://feastorg.github.io/nano-328p/renders/board_top.png)
    - [board bottom](https://feastorg.github.io/nano-328p/renders/board_bottom.png)
    - [JLC panel top](https://feastorg.github.io/nano-328p/kibot/nano-328p_JLC_panel_top.png)
