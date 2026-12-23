@@ -65,7 +65,7 @@ Check these on the first boards:
 ## Bill of materials
 
 The schematic is the BOM. Each fitted part carries `Manufacturer`, `MPN` and `LCSC`: a JLC/LCSC
-part number when JLC places it, or `hand` when it is soldered by hand (the three pin headers).
+part number when JLC places it, or `hand` when it is soldered by hand (J1 and the three pin headers).
 `just bom` writes `build/bom.csv`, one row per value, footprint and MPN; without `just`:
 
 ```sh
@@ -75,11 +75,11 @@ kicad-cli sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,LC
 ```
 
 - JLC parts sit on both sides, so the order is a two-sided Standard assembly.
-- J1 (Micro-B, Amphenol 10118193-0001LF) is SMT with two through-hole shield legs ("2 DIP
-  legs" in Amphenol's table). JLC places it; the legs need through-hole soldering, by JLC's
-  through-hole service or by hand.
-  Amphenol supplies it on tape and reel, so pin-in-paste reflow may cover the legs; check the
-  first boards.
+- U2 is the FT231XS-R (C132160), the tape-and-reel packing of the FT231XS-U (FTDI FT_000565 v1.8,
+  section 1.2). JLC had 4,414 of the -R and none of the -U (C89607) on 2026-12-23.
+- J1 (Micro-B, Amphenol 10118193-0001LF) is soldered by hand: JLC had none (C132562) on 2026-12-23.
+  It has five SMT pins and two through-hole shield legs ("2 DIP legs" in Amphenol's table). Solder it
+  before J2, J3 and J4. If its pads arrive tinned, level them with braid first so it sits flat.
 - Keep VIN at 12 V or below. C15 is an MnO2 tantalum rated 25 V, and its surge derating to
   50 % for a hot-plugged input allows 12.5 V; 15 V would be 60 %.
 

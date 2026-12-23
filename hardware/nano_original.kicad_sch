@@ -14492,7 +14492,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C132562"
+		(property "LCSC" "hand"
 			(at 25.4 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -14631,7 +14631,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FT231XS-U"
+		(property "Value" "FT231XS-R"
 			(at 99.9333 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14686,7 +14686,7 @@
 				)
 			)
 		)
-		(property "MPN" "FT231XS-U"
+		(property "MPN" "FT231XS-R"
 			(at 95.25 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -14697,7 +14697,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C89607"
+		(property "LCSC" "C132160"
 			(at 95.25 105.41 0)
 			(hide yes)
 			(show_name no)
