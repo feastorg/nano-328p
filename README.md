@@ -25,6 +25,45 @@ ATmega328P-MUR, FT231XS USB-UART on Micro-B, 43.2 × 18 mm, two layers, parts on
 - The upper LED, D4 (green), shows RX; the lower one, D3 (red), shows TX. Below them, D5
   (yellow) is L on D13 and D1 (green) is ON.
 
+## Firmware
+
+[`firmware/`](firmware/) is a [PlatformIO](https://platformio.org/) project with a bring-up test
+program. I have not run any of it on a board yet: neither the bootloader step, nor the upload, nor
+the program.
+
+```sh
+pio run -d firmware
+```
+
+To PlatformIO and the Arduino IDE this is a stock Arduino Nano with the new bootloader: board
+`nanoatmega328new`, in the IDE "Arduino Nano", processor "ATmega328P".
+
+### First upload: the bootloader, once per board
+
+It takes an AVR ISP programmer on J4, the standard 2x3 header: pin 1 (MISO) is at the outer end of the
+board, on the VIN side. J4 pin 2 is +5V, so use a 5 V programmer. `platformio.ini` is set for a
+USBasp; for another programmer change `upload_protocol` there.
+
+```sh
+pio run -d firmware -e nano_328p_bootloader -t bootloader
+```
+
+This erases the chip and writes the Nano's own fuses (low 0xFF, high 0xDA, extended 0xFD) and
+Optiboot.
+
+### Normal upload
+
+Over the board's own USB port; DTR resets the board into Optiboot:
+
+```sh
+pio run -d firmware -t upload
+pio device monitor -d firmware
+```
+
+The test program blinks L, prints a counter, scans I2C on A4/A5 (`i`) and drives one header pin at a
+time (`D5 h`, `D5 l`, `x` to release), for checking the headers with a meter. It refuses D0
+and D1 (this serial port), A6 and A7 (analog inputs only), RST and AREF.
+
 ## Design rules
 
 The Default netclass here is 0.2 mm track and 0.2 mm clearance, with 0.6/0.3 mm vias. That is
