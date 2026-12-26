@@ -48,6 +48,25 @@ USBasp; for another programmer change `upload_protocol` there.
 pio run -d firmware -e nano_328p_bootloader -t bootloader
 ```
 
+A spare 5 V Arduino Uno or classic Nano works as the programmer too. Upload the Arduino IDE's example
+11.ArduinoISP to it, then wire it to J4, with this board's USB port unplugged:
+
+| Arduino | J4 |
+| --- | --- |
+| 12 | 1 (MISO) |
+| 5V | 2 (+5V) |
+| 13 | 3 (SCK) |
+| 11 | 4 (MOSI) |
+| 10 | 5 (RESET) |
+| GND | 6 (GND) |
+
+If avrdude does not get an answer, put 10 µF between the Arduino's RESET (+) and GND after uploading the
+sketch, so that opening its port does not reset it. With the Arduino's port:
+
+```sh
+pio run -d firmware -e nano_328p_bootloader_arduino -t bootloader --upload-port /dev/ttyUSB0
+```
+
 This erases the chip and writes the Nano's own fuses (low 0xFF, high 0xDA, extended 0xFD) and
 Optiboot.
 
